@@ -1,0 +1,9 @@
+{
+  "name": "sooquna/sdk",
+  "description": "Build Sooquna apps in PHP: the Admin API (GraphQL and REST), install, webhooks, and rules and screens answered by your server.",
+  "type": "library",
+  "license": "MIT",
+  "require": { "php": ">=8.2", "ext-curl": "*", "ext-json": "*" },
+  "autoload": { "psr-4": { "Sooquna\\": "src/" } },
+  "scripts": { "test": "php tests/run.php" }
+}
